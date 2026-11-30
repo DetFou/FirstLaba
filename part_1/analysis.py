@@ -17,7 +17,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import OneHotEncoder
 
 BASE_DIR = Path(__file__).resolve().parent
-DATA_FILE = BASE_DIR / "student_data.csv"
+DATA_FILE = BASE_DIR.parent / "student_data.csv"
 RESULT_FILE = BASE_DIR / "results.html"
 
 
